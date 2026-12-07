@@ -74,15 +74,11 @@ An intelligent water management system that automates water storage and distribu
 | LED | Visual status indicator |
 | DC-DC buck converter | Steps mains-derived supply down to a safe voltage |
 
-> 📝 *Please replace or confirm model numbers (e.g., exact quality sensor, converter, pump rating).*
-
 ## 🛠 Working Prototype
 
->
-> ```md
-> ![HydroTitans working prototype](prototype_img.jpg)
-> ```
-
+## 🛠 Working Prototype
+ 
+![HydroTitans working prototype](prototype_img.jpg)
 
 ## 🌍 Impact & Sustainable Development Goals
 
