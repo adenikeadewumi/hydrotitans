@@ -14,10 +14,8 @@ Built by **Team HydroTitans**, an Arduino-based system that automates household 
 - [System Architecture](#-system-architecture)
 - [Hardware Components](#-hardware-components)
 - [Working Prototype](#-working-prototype)
-- [Getting Started](#-getting-started)
 - [Impact & SDGs](#-impact--sustainable-development-goals)
 - [Team](#-team)
-- [License](#-license)
 
 ---
 
@@ -80,48 +78,11 @@ An intelligent water management system that automates water storage and distribu
 
 ## 🛠 Working Prototype
 
-> 📸 *Add photos or a demo video of the prototype here.*
 >
 > ```md
-> ![Prototype](docs/images/prototype.jpg)
+> ![Prototype](Prototype%20Image.jpg)
 > ```
 
-## 🚀 Getting Started
-
-> ⚠️ *The slides don't include code or wiring details, so the sections below are a template to complete.*
-
-### Prerequisites
-
-- Arduino IDE (or PlatformIO)
-- Arduino Uno and the components listed above
-- Required libraries: *(list any, e.g., NewPing for HC-SR04)*
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone <your-repo-url>
-cd hydrotitans
-
-# 2. Open the sketch in Arduino IDE
-#    File → Open → src/hydrotitans.ino
-
-# 3. Select board: Arduino Uno, choose the correct port, then Upload
-```
-
-### Wiring
-
-*Add a pin-mapping table and a circuit diagram (e.g., Fritzing) here.*
-
-| Component | Arduino Pin |
-|-----------|-------------|
-| HC-SR04 Trig | `D?` |
-| HC-SR04 Echo | `D?` |
-| Water sensor | `A?` |
-| Solenoid valve (via relay/driver) | `D?` |
-| Pump (via relay/driver) | `D?` |
-| Buzzer | `D?` |
-| LED | `D?` |
 
 ## 🌍 Impact & Sustainable Development Goals
 
@@ -142,14 +103,10 @@ cd hydrotitans
 
 **Team HydroTitans**
 
-- *Name 1*: role
-- *Name 2*: role
-- *Name 3*: role
+- Adenike Adewumi: Technical Group Leader and firmware Engineer
+- Emmanuel Onakoya: Hardware Engineer
+- Glory Akanbi: Embedded System's Engineer
 
-## 📄 License
 
-*Add a license (e.g., MIT) and a `LICENSE` file.*
-
----
 
 <p align="center"><i>Real-time Monitoring. Intelligent Automation. Clean Water. Always.</i></p>
