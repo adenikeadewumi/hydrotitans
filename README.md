@@ -80,7 +80,7 @@ An intelligent water management system that automates water storage and distribu
 
 >
 > ```md
-> ![Prototype](Prototype%20Image.jpg)
+> ![HydroTitans working prototype](prototype_img.jpg)
 > ```
 
 
